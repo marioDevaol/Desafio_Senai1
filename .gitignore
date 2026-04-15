@@ -1,0 +1,9 @@
+# Arquivos compilados (Objetos)
+*.o
+
+# Executáveis
+*.exe
+desafio
+
+# Pastas de configuração do VS Code (opcional)
+.vscode/
